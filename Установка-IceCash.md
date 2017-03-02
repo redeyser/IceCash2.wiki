@@ -106,13 +106,13 @@ python serialtokbd.py /dev/ttyS0&
 Сервис
 
 В сервисе можно проверить обмен данными. Принять прайс, выгрузить транзакции, зет-отчеты. То есть разово и вручную. Но вообще-то лучше это настроить в crontab и все обмены будут делаться автоматически с некоторой регулярностью. При таком обмене сначала будет запрашиваться номер последних изменений - копеечный объем информации, и только если есть необходимость - будут загружены/выгружены новые данные. Пример файла crontab должен лежать в этом же каталоге. Вот его содержимое:
-`
- SHELL=/bin/sh
- PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
- ICEDIR=/home/kassir/dIceCash
 
- # upload
- # Каждую минуту выгружать чеки
+    SHELL=/bin/sh
+    PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
+    ICEDIR=/home/kassir/dIceCash
+
+    # upload
+    # Каждую минуту выгружать чеки
  */1  *  * * *   kassir  cd $ICEDIR && python dUpload.py dw_checks
  #Каждые пять минут выгружать зет отчеты
  */5  *  * * *   kassir  cd $ICEDIR && python dUpload.py dw_zets
