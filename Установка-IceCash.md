@@ -110,29 +110,29 @@ SHELL=/bin/sh
 PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
 ICEDIR=/home/kassir/dIceCash
 
-`# upload`
-`# Каждую минуту выгружать чеки`
-`*/1  *  * * *   kassir  cd $ICEDIR && python dUpload.py dw_checks`
-`#Каждые пять минут выгружать зет отчеты`
-`*/5  *  * * *   kassir  cd $ICEDIR && python dUpload.py dw_zets`
-`#Каждые 10 минут проверять и загружать прайс`
-`*/10 *  * * *   kassir  cd $ICEDIR && python dUpload.py dw_price`
-`#Каждые 12 минут проверять и загружать акции`
-`*/12 *  * * *   kassir  cd $ICEDIR && python dUpload.py dw_actions`
-`#Каждые 14 минут проверять и обновлять серверные переменные`
-`*/14 *  * * *   kassir  cd $ICEDIR && python dUpload.py dw_sets`
-`#upgrade`
-`#Каждые 15 минут проверять и обновлять программу`
-`15    *  * * *   root  cd $ICEDIR && python dUpload.py dw_upgrade_prog`
-`#Каждые 15 минут проверять и обновлять систему`
-`16    *  * * *   root  cd $ICEDIR && python dUpload.py dw_upgrade_base`
-`#egais`
-`#Каждые 10 минут проверять работает ли УТМ ЕГАИС  и перезапускать его если не работает`
-`*/10 *  * * *   kassir  cd $ICEDIR && python dUpload.py restart_egais`
-`#Каждые 15 минут производить обмен окументами с УТМ ЕГАИС`
-`*/15 *  * * *   kassir  cd $ICEDIR && python dUpload.py ex_egais`
-`#Каждые 30 минут проверять есть ли новые документы ЕГАИС и оповещать пользователя о них. (нужна утилита gmessage)`
-`30   *  * * *   kassir  cd $ICEDIR && python dUpload.py vf_egais`
+ # upload
+ # Каждую минуту выгружать чеки
+ */1  *  * * *   kassir  cd $ICEDIR && python dUpload.py dw_checks
+ #Каждые пять минут выгружать зет отчеты
+ */5  *  * * *   kassir  cd $ICEDIR && python dUpload.py dw_zets
+ #Каждые 10 минут проверять и загружать прайс
+ */10 *  * * *   kassir  cd $ICEDIR && python dUpload.py dw_price
+ #Каждые 12 минут проверять и загружать акции
+ */12 *  * * *   kassir  cd $ICEDIR && python dUpload.py dw_actions
+ #Каждые 14 минут проверять и обновлять серверные переменные
+ */14 *  * * *   kassir  cd $ICEDIR && python dUpload.py dw_sets
+ #upgrade
+ #Каждые 15 минут проверять и обновлять программу
+ 15    *  * * *   root  cd $ICEDIR && python dUpload.py dw_upgrade_prog
+ #Каждые 15 минут проверять и обновлять систему
+ 16    *  * * *   root  cd $ICEDIR && python dUpload.py dw_upgrade_base
+ #egais
+ #Каждые 10 минут проверять работает ли УТМ ЕГАИС  и перезапускать его если не работает
+ */10 *  * * *   kassir  cd $ICEDIR && python dUpload.py restart_egais
+ #Каждые 15 минут производить обмен окументами с УТМ ЕГАИС
+ */15 *  * * *   kassir  cd $ICEDIR && python dUpload.py ex_egais
+ #Каждые 30 минут проверять есть ли новые документы ЕГАИС и оповещать пользователя о них. (нужна утилита gmessage)
+ 30   *  * * *   kassir  cd $ICEDIR && python dUpload.py vf_egais
 
 То есть все обращения к скрипту dUpload.py, который входит в IceCash. Если у вас нет ЕГАИС или вы не используете Акции, обновления, то это можно отключить. Немного о сути данных:
 Чеки.
