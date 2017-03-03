@@ -1,7 +1,7 @@
 ## Введение
 В этом разделе описано в общем обо всем, касающемся системы сервисов IceCash
 
-[Читать](https://github.com/redeyser/IceCash2/wiki/1.-%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5)
+[Читать](https://github.com/redeyser/IceCash2/wiki/001_entry)
 
 ## Установка и настройка
 Подробно о том как установить.
