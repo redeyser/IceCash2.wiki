@@ -12,3 +12,8 @@
 Описание принципа обмена и подробно протокол.
 
 [Читать](https://github.com/redeyser/IceCash2/wiki/003_exchange)
+
+## Работа с чеком
+Описание модуля работы с чеком
+
+[Читать](https://github.com/redeyser/IceCash2/wiki/004_check)
